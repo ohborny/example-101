@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Invaders</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="arcade">
+    <header>
+      <h1>SPACE INVADERS</h1>
+      <div class="hud">
+        <span>SCORE <strong id="score">0</strong></span>
+        <span class="hud-lives">LIVES <span id="lives" class="lives-hearts" aria-label="3 lives"></span></span>
+        <span>LEVEL <strong id="level">1</strong></span>
+      </div>
+      <div id="powerup-hud" class="powerup-hud hidden"></div>
+    </header>
+
+    <canvas id="game" width="800" height="600"></canvas>
+
+    <div id="overlay" class="overlay hidden">
+      <p id="overlay-title">GAME OVER</p>
+      <p id="overlay-sub">Press SPACE to play</p>
+    </div>
+
+    <div id="powerup-overlay" class="overlay powerup-overlay hidden">
+      <p class="powerup-title">POWER UP!</p>
+      <p class="powerup-sub">Score milestone reached — choose one</p>
+      <div class="powerup-options">
+        <button type="button" id="powerup-0" class="powerup-card">
+          <span class="powerup-card-name"></span>
+          <span class="powerup-card-desc"></span>
+          <span class="powerup-card-stack"></span>
+        </button>
+        <button type="button" id="powerup-1" class="powerup-card">
+          <span class="powerup-card-name"></span>
+          <span class="powerup-card-desc"></span>
+          <span class="powerup-card-stack"></span>
+        </button>
+      </div>
+      <p class="powerup-hint"><kbd>1</kbd> or <kbd>2</kbd> to select</p>
+    </div>
+
+    <footer>
+      <kbd>←</kbd><kbd>→</kbd> move &nbsp; <kbd>SPACE</kbd> shoot &nbsp; <kbd>P</kbd> pause &nbsp; · &nbsp; powerups every 2000 pts
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
